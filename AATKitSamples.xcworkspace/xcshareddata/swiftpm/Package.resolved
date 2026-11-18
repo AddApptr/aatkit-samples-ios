@@ -1,0 +1,222 @@
+{
+  "originHash" : "6895a97fe78ad07cfecbcc617133814a08c630088246377964ba97aacdd47eb3",
+  "pins" : [
+    {
+      "identity" : "aatkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit.git",
+      "state" : {
+        "revision" : "e31eb7a495d91b29c6632bca4e572932248ffde9",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-applovin",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-AppLovin.git",
+      "state" : {
+        "revision" : "d67b596e2643786191dfa3b9208454c6bdff4870",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-appnexus",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-AppNexus.git",
+      "state" : {
+        "revision" : "5c11b3d54b326170faa54eb53ec087ad89ddfe72",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-default",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-Default",
+      "state" : {
+        "revision" : "5f16e82cfb86fac7cbc4cd6b394a91606484c3fc",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-digitalturbinebidding",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-DigitalTurbineBidding.git",
+      "state" : {
+        "revision" : "b3bfa7f8bd9eecb120392de8bea5206133429429",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-googlecmp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-GoogleCMP",
+      "state" : {
+        "revision" : "f58e3cb4fdc1c49c17ef2e2359f00c1a44ec9905",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-googlemobileads",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-GoogleMobileAds.git",
+      "state" : {
+        "revision" : "52765a6da1ed424d7aa421f2ab0d0d2dd124f057",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-googlepartnerbidding",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-GooglePartnerBidding.git",
+      "state" : {
+        "revision" : "deeab86c57e4800c4954a5ab4e751730a9c94c0d",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-gravitertb",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-GraviteRTB.git",
+      "state" : {
+        "revision" : "2b37bf015b865624cbbee3fcbada3015386c29a2",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-inmobi",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-InMobi.git",
+      "state" : {
+        "revision" : "dd1fe54cf07d3db021ec56c0b375a93bdf71af38",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-ironsource",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-IronSource.git",
+      "state" : {
+        "revision" : "3e6941af3f33c6aef1d48cfa971999e40eafb136",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-metabidding",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-MetaBidding.git",
+      "state" : {
+        "revision" : "c30006b503264e3943aaa7b87b796e2dd06543fb",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-mintegral",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-Mintegral.git",
+      "state" : {
+        "revision" : "d294a8723803875533f7babebfa6ce7651cabfec",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-molocobidding",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-MolocoBidding.git",
+      "state" : {
+        "revision" : "f7bcd623772e1d3e2e82a690c28ae8d8606a0b2e",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-prebid",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-Prebid.git",
+      "state" : {
+        "revision" : "664e94943fa40e6747816663dbfd43f6911b4301",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-pubnative",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-PubNative.git",
+      "state" : {
+        "revision" : "875fa036db7fa228959c521983e1f330a3ff30ca",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-sourcepointcmp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-SourcePointCMP",
+      "state" : {
+        "revision" : "faaa8a10fd832718c59bd9d41a645d9c9512c48b",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-tappx",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-Tappx.git",
+      "state" : {
+        "revision" : "fb960e88ce31cebc352f555b07c744df30bdc120",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-unity",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-Unity.git",
+      "state" : {
+        "revision" : "b67734cc4a36e0f7ecb96cfbf44c453b03fd3a60",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "aatkit-vungle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/AATKit-Vungle.git",
+      "state" : {
+        "revision" : "30da545c062670afd6639fdb42477c5822282302",
+        "version" : "3.18.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
+      "state" : {
+        "revision" : "02544c3400d228cce5718e22f71f8d02787ba91e",
+        "version" : "13.6.4"
+      }
+    },
+    {
+      "identity" : "rtbsdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AddApptr/RTBSDK.git",
+      "state" : {
+        "revision" : "cce98d68d6600e4efee216609ab44d46eb51b6d3",
+        "version" : "1.11.1"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-mobile-ads",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
+      "state" : {
+        "revision" : "54efe6d39a7b41b84c1041f21c704a7e6a493d7a",
+        "version" : "13.9.0"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-user-messaging-platform",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git",
+      "state" : {
+        "revision" : "13b248eaa73b7826f0efb1bcf455e251d65ecb1b",
+        "version" : "3.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}

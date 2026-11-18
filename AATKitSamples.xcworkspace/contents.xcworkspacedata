@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:BannerSample/bannerSample.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:InfeedStaticAPISample/StaticInfeedBanner.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:FullscreenRVSample/FullscreenRVSamples.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:AppOpenSample/AppOpenSampleApp.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:NativeAdsSample/NativeAdSamples.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:ConsentSample/ConsentSample.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:SwiftUISample/AATSwiftUISampleApp.xcodeproj">
+   </FileRef>
+</Workspace>

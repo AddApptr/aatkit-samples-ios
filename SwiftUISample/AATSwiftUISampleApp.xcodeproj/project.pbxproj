@@ -1,0 +1,553 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		075F61140AEA0EBE86AA5F5D /* SampleDependencies in Frameworks */ = {isa = PBXBuildFile; productRef = 3891B519B424928515C1B4ED /* SampleDependencies */; };
+		1EB221E227281D07005F36B0 /* AvengerDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB221DA27281D06005F36B0 /* AvengerDetail.swift */; };
+		1EB221E427281D07005F36B0 /* AvengersCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB221DF27281D06005F36B0 /* AvengersCell.swift */; };
+		1EB221E527281D07005F36B0 /* Avengers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB221E127281D06005F36B0 /* Avengers.swift */; };
+		1EB221EB27281D35005F36B0 /* AATBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB221E927281D35005F36B0 /* AATBannerView.swift */; };
+		1EB221EF2728244B005F36B0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB221EE2728244B005F36B0 /* AppDelegate.swift */; };
+		1EFDEF62272813D400077901 /* AATSwiftUISampleAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFDEF61272813D400077901 /* AATSwiftUISampleAppApp.swift */; };
+		1EFDEF64272813D400077901 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFDEF63272813D400077901 /* ContentView.swift */; };
+		1EFDEF66272813D700077901 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1EFDEF65272813D700077901 /* Assets.xcassets */; };
+		1EFDEF69272813D700077901 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1EFDEF68272813D700077901 /* Preview Assets.xcassets */; };
+		1EFDEF722728144D00077901 /* InfeedBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFDEF712728144D00077901 /* InfeedBannerView.swift */; };
+		4D36C1C227313BD100D8F9DD /* NativeAdsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D36C1C127313BD100D8F9DD /* NativeAdsView.swift */; };
+		4D8A3AFF2732987D00AF1AAB /* NativeAdViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D8A3AFE2732987D00AF1AAB /* NativeAdViewModel.swift */; };
+		4D8A3B01273298C100AF1AAB /* NativeAdLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D8A3B00273298C100AF1AAB /* NativeAdLoader.swift */; };
+		4D8A3B052732BB8D00AF1AAB /* AATNativeAdViewWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D8A3B042732BB8D00AF1AAB /* AATNativeAdViewWrapper.swift */; };
+		4D96DF602729ACDB00781B3F /* FullscreenAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D96DF5F2729ACDB00781B3F /* FullscreenAdView.swift */; };
+		4D96DF62272B23AE00781B3F /* FullscreenAdLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D96DF61272B23AE00781B3F /* FullscreenAdLoader.swift */; };
+		4D96DF64272B246800781B3F /* UIApplication+TopViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D96DF63272B246800781B3F /* UIApplication+TopViewController.swift */; };
+		4DA2BAFB273159EA00774641 /* AATNativeAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DA2BAF9273159EA00774641 /* AATNativeAdView.swift */; };
+		4DA2BAFC273159EA00774641 /* AATGoogleNativeAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DA2BAFA273159EA00774641 /* AATGoogleNativeAdView.swift */; };
+		4DA2BAFE27315A9B00774641 /* AATNativeAdView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 4DA2BAFD27315A9B00774641 /* AATNativeAdView.xib */; };
+		4DA2BB0127315CA900774641 /* AATGoogleNativeAdView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 4DA2BB0027315C7C00774641 /* AATGoogleNativeAdView.xib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1EB221DA27281D06005F36B0 /* AvengerDetail.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AvengerDetail.swift; sourceTree = "<group>"; };
+		1EB221DF27281D06005F36B0 /* AvengersCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AvengersCell.swift; sourceTree = "<group>"; };
+		1EB221E127281D06005F36B0 /* Avengers.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Avengers.swift; sourceTree = "<group>"; };
+		1EB221E927281D35005F36B0 /* AATBannerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AATBannerView.swift; sourceTree = "<group>"; };
+		1EB221EC27281FFB005F36B0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1EB221EE2728244B005F36B0 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1EFDEF5E272813D400077901 /* AATSwiftUISampleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AATSwiftUISampleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1EFDEF61272813D400077901 /* AATSwiftUISampleAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AATSwiftUISampleAppApp.swift; sourceTree = "<group>"; };
+		1EFDEF63272813D400077901 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1EFDEF65272813D700077901 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1EFDEF68272813D700077901 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		1EFDEF712728144D00077901 /* InfeedBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfeedBannerView.swift; sourceTree = "<group>"; };
+		4D36C1C127313BD100D8F9DD /* NativeAdsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdsView.swift; sourceTree = "<group>"; };
+		4D8A3AFE2732987D00AF1AAB /* NativeAdViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdViewModel.swift; sourceTree = "<group>"; };
+		4D8A3B00273298C100AF1AAB /* NativeAdLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdLoader.swift; sourceTree = "<group>"; };
+		4D8A3B042732BB8D00AF1AAB /* AATNativeAdViewWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AATNativeAdViewWrapper.swift; sourceTree = "<group>"; };
+		4D96DF5F2729ACDB00781B3F /* FullscreenAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullscreenAdView.swift; sourceTree = "<group>"; };
+		4D96DF61272B23AE00781B3F /* FullscreenAdLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullscreenAdLoader.swift; sourceTree = "<group>"; };
+		4D96DF63272B246800781B3F /* UIApplication+TopViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIApplication+TopViewController.swift"; sourceTree = "<group>"; };
+		4DA2BAF9273159EA00774641 /* AATNativeAdView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AATNativeAdView.swift; sourceTree = "<group>"; };
+		4DA2BAFA273159EA00774641 /* AATGoogleNativeAdView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AATGoogleNativeAdView.swift; sourceTree = "<group>"; };
+		4DA2BAFD27315A9B00774641 /* AATNativeAdView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AATNativeAdView.xib; sourceTree = "<group>"; };
+		4DA2BB0027315C7C00774641 /* AATGoogleNativeAdView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AATGoogleNativeAdView.xib; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1EFDEF5B272813D400077901 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				075F61140AEA0EBE86AA5F5D /* SampleDependencies in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1EB221D727281D06005F36B0 /* Avengers */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221DB27281D06005F36B0 /* List */,
+				1EB221D827281D06005F36B0 /* Details */,
+				1EB221E027281D06005F36B0 /* Model */,
+			);
+			path = Avengers;
+			sourceTree = "<group>";
+		};
+		1EB221D827281D06005F36B0 /* Details */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221D927281D06005F36B0 /* ViewController */,
+			);
+			path = Details;
+			sourceTree = "<group>";
+		};
+		1EB221D927281D06005F36B0 /* ViewController */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221DA27281D06005F36B0 /* AvengerDetail.swift */,
+			);
+			path = ViewController;
+			sourceTree = "<group>";
+		};
+		1EB221DB27281D06005F36B0 /* List */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221DE27281D06005F36B0 /* TableViewCell */,
+			);
+			path = List;
+			sourceTree = "<group>";
+		};
+		1EB221DE27281D06005F36B0 /* TableViewCell */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221DF27281D06005F36B0 /* AvengersCell.swift */,
+			);
+			path = TableViewCell;
+			sourceTree = "<group>";
+		};
+		1EB221E027281D06005F36B0 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221E127281D06005F36B0 /* Avengers.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		1EB221E627281D35005F36B0 /* Ads */ = {
+			isa = PBXGroup;
+			children = (
+				4DA2BAFF27315AA900774641 /* NativeAd */,
+				D6857252272FE71C0086DF98 /* Fullscreen */,
+				1EB221E727281D35005F36B0 /* Banner */,
+			);
+			path = Ads;
+			sourceTree = "<group>";
+		};
+		1EB221E727281D35005F36B0 /* Banner */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221E927281D35005F36B0 /* AATBannerView.swift */,
+				1EB221D727281D06005F36B0 /* Avengers */,
+			);
+			path = Banner;
+			sourceTree = "<group>";
+		};
+		1EB221ED2728244B005F36B0 /* AppDelegate */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221EE2728244B005F36B0 /* AppDelegate.swift */,
+				4D96DF63272B246800781B3F /* UIApplication+TopViewController.swift */,
+			);
+			path = AppDelegate;
+			sourceTree = "<group>";
+		};
+		1EFDEF55272813D400077901 = {
+			isa = PBXGroup;
+			children = (
+				1EFDEF60272813D400077901 /* AATSwiftUISampleApp */,
+				1EFDEF5F272813D400077901 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1EFDEF5F272813D400077901 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1EFDEF5E272813D400077901 /* AATSwiftUISampleApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1EFDEF60272813D400077901 /* AATSwiftUISampleApp */ = {
+			isa = PBXGroup;
+			children = (
+				1EB221ED2728244B005F36B0 /* AppDelegate */,
+				1EB221EC27281FFB005F36B0 /* Info.plist */,
+				1EFDEF61272813D400077901 /* AATSwiftUISampleAppApp.swift */,
+				1EFDEF63272813D400077901 /* ContentView.swift */,
+				D6FE028C2732DC32008E9DA4 /* AdsFormatsViews */,
+				1EB221E627281D35005F36B0 /* Ads */,
+				1EFDEF65272813D700077901 /* Assets.xcassets */,
+				1EFDEF67272813D700077901 /* Preview Content */,
+			);
+			path = AATSwiftUISampleApp;
+			sourceTree = "<group>";
+		};
+		1EFDEF67272813D700077901 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				1EFDEF68272813D700077901 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		4DA2BAFF27315AA900774641 /* NativeAd */ = {
+			isa = PBXGroup;
+			children = (
+				4D8A3AFE2732987D00AF1AAB /* NativeAdViewModel.swift */,
+				4D8A3B00273298C100AF1AAB /* NativeAdLoader.swift */,
+				4D8A3B042732BB8D00AF1AAB /* AATNativeAdViewWrapper.swift */,
+				D6FE028E2732DCCF008E9DA4 /* XIBs */,
+			);
+			path = NativeAd;
+			sourceTree = "<group>";
+		};
+		D6857252272FE71C0086DF98 /* Fullscreen */ = {
+			isa = PBXGroup;
+			children = (
+				4D96DF61272B23AE00781B3F /* FullscreenAdLoader.swift */,
+			);
+			path = Fullscreen;
+			sourceTree = "<group>";
+		};
+		D6FE028C2732DC32008E9DA4 /* AdsFormatsViews */ = {
+			isa = PBXGroup;
+			children = (
+				1EFDEF712728144D00077901 /* InfeedBannerView.swift */,
+				4D96DF5F2729ACDB00781B3F /* FullscreenAdView.swift */,
+				4D36C1C127313BD100D8F9DD /* NativeAdsView.swift */,
+			);
+			path = AdsFormatsViews;
+			sourceTree = "<group>";
+		};
+		D6FE028E2732DCCF008E9DA4 /* XIBs */ = {
+			isa = PBXGroup;
+			children = (
+				4DA2BAFA273159EA00774641 /* AATGoogleNativeAdView.swift */,
+				4DA2BB0027315C7C00774641 /* AATGoogleNativeAdView.xib */,
+				4DA2BAF9273159EA00774641 /* AATNativeAdView.swift */,
+				4DA2BAFD27315A9B00774641 /* AATNativeAdView.xib */,
+			);
+			path = XIBs;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1EFDEF5D272813D400077901 /* AATSwiftUISampleApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1EFDEF6C272813D700077901 /* Build configuration list for PBXNativeTarget "AATSwiftUISampleApp" */;
+			buildPhases = (
+				1EFDEF5A272813D400077901 /* Sources */,
+				1EFDEF5B272813D400077901 /* Frameworks */,
+				1EFDEF5C272813D400077901 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AATSwiftUISampleApp;
+			packageProductDependencies = (
+				3891B519B424928515C1B4ED /* SampleDependencies */,
+			);
+			productName = AATSwiftUISampleApp;
+			productReference = 1EFDEF5E272813D400077901 /* AATSwiftUISampleApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1EFDEF56272813D400077901 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1300;
+				LastUpgradeCheck = 1300;
+				TargetAttributes = {
+					1EFDEF5D272813D400077901 = {
+						CreatedOnToolsVersion = 13.0;
+					};
+				};
+			};
+			buildConfigurationList = 1EFDEF59272813D400077901 /* Build configuration list for PBXProject "AATSwiftUISampleApp" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1EFDEF55272813D400077901;
+			packageReferences = (
+				3FB5F117ADDB165E8707E8B7 /* XCLocalSwiftPackageReference "Dependencies" */,
+			);
+			productRefGroup = 1EFDEF5F272813D400077901 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1EFDEF5D272813D400077901 /* AATSwiftUISampleApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1EFDEF5C272813D400077901 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DA2BB0127315CA900774641 /* AATGoogleNativeAdView.xib in Resources */,
+				4DA2BAFE27315A9B00774641 /* AATNativeAdView.xib in Resources */,
+				1EFDEF69272813D700077901 /* Preview Assets.xcassets in Resources */,
+				1EFDEF66272813D700077901 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1EFDEF5A272813D400077901 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D96DF62272B23AE00781B3F /* FullscreenAdLoader.swift in Sources */,
+				4D8A3B052732BB8D00AF1AAB /* AATNativeAdViewWrapper.swift in Sources */,
+				1EB221EF2728244B005F36B0 /* AppDelegate.swift in Sources */,
+				4D8A3B01273298C100AF1AAB /* NativeAdLoader.swift in Sources */,
+				4D96DF602729ACDB00781B3F /* FullscreenAdView.swift in Sources */,
+				1EFDEF64272813D400077901 /* ContentView.swift in Sources */,
+				1EB221E527281D07005F36B0 /* Avengers.swift in Sources */,
+				1EB221EB27281D35005F36B0 /* AATBannerView.swift in Sources */,
+				1EB221E227281D07005F36B0 /* AvengerDetail.swift in Sources */,
+				4DA2BAFC273159EA00774641 /* AATGoogleNativeAdView.swift in Sources */,
+				1EFDEF722728144D00077901 /* InfeedBannerView.swift in Sources */,
+				4D36C1C227313BD100D8F9DD /* NativeAdsView.swift in Sources */,
+				4D8A3AFF2732987D00AF1AAB /* NativeAdViewModel.swift in Sources */,
+				4DA2BAFB273159EA00774641 /* AATNativeAdView.swift in Sources */,
+				4D96DF64272B246800781B3F /* UIApplication+TopViewController.swift in Sources */,
+				1EB221E427281D07005F36B0 /* AvengersCell.swift in Sources */,
+				1EFDEF62272813D400077901 /* AATSwiftUISampleAppApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1EFDEF6A272813D700077901 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1EFDEF6B272813D700077901 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1EFDEF6D272813D700077901 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AATSwiftUISampleApp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AATSwiftUISampleApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gravite.samples.SwiftUISample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1EFDEF6E272813D700077901 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AATSwiftUISampleApp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AATSwiftUISampleApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gravite.samples.SwiftUISample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1EFDEF59272813D400077901 /* Build configuration list for PBXProject "AATSwiftUISampleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1EFDEF6A272813D700077901 /* Debug */,
+				1EFDEF6B272813D700077901 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1EFDEF6C272813D700077901 /* Build configuration list for PBXNativeTarget "AATSwiftUISampleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1EFDEF6D272813D700077901 /* Debug */,
+				1EFDEF6E272813D700077901 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3FB5F117ADDB165E8707E8B7 /* XCLocalSwiftPackageReference "Dependencies" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../Dependencies;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3891B519B424928515C1B4ED /* SampleDependencies */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3FB5F117ADDB165E8707E8B7 /* XCLocalSwiftPackageReference "Dependencies" */;
+			productName = SampleDependencies;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1EFDEF56272813D400077901 /* Project object */;
+}

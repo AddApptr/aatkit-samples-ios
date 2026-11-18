@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="18122" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="1uS-wP-TmY">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="18093"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="jG2-9E-ZUY">
+            <objects>
+                <viewController id="A1P-j8-HOB" customClass="ViewController" customModule="InfeedBanner" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="3BE-YW-3Vg">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="vcL-Ku-XQ0">
+                                <rect key="frame" x="0.0" y="88" width="414" height="774"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="cell" rowHeight="127" id="ro2-4M-fhK" customClass="InfeedTableViewCell" customModule="InfeedBanner" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="24.5" width="414" height="127"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="ro2-4M-fhK" id="K9p-Nh-zxt">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="127"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="m5r-ef-Gn9">
+                                                    <rect key="frame" x="40" y="53" width="374" height="21"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="m5r-ef-Gn9" firstAttribute="centerY" secondItem="K9p-Nh-zxt" secondAttribute="centerY" id="FkY-pN-SSk"/>
+                                                <constraint firstItem="m5r-ef-Gn9" firstAttribute="trailing" secondItem="K9p-Nh-zxt" secondAttribute="trailingMargin" constant="20" id="r68-fM-QHU"/>
+                                                <constraint firstItem="m5r-ef-Gn9" firstAttribute="leading" secondItem="K9p-Nh-zxt" secondAttribute="leadingMargin" constant="20" id="wwR-fc-PE9"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="titleLabel" destination="m5r-ef-Gn9" id="JZ2-26-7Ca"/>
+                                        </connections>
+                                    </tableViewCell>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="adCell" rowHeight="136" id="pSM-tl-9ei" customClass="AdTableViewCell" customModule="InfeedBanner" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="151.5" width="414" height="136"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="pSM-tl-9ei" id="L3O-9H-ko1">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="136"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wun-VL-TA3">
+                                                    <rect key="frame" x="0.0" y="0.0" width="414" height="136"/>
+                                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                </view>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="bottom" secondItem="wun-VL-TA3" secondAttribute="bottom" id="7q0-uY-5DM"/>
+                                                <constraint firstAttribute="trailing" secondItem="wun-VL-TA3" secondAttribute="trailing" id="8dt-Cw-6YE"/>
+                                                <constraint firstItem="wun-VL-TA3" firstAttribute="top" secondItem="L3O-9H-ko1" secondAttribute="top" id="m4E-FQ-DWs"/>
+                                                <constraint firstItem="wun-VL-TA3" firstAttribute="leading" secondItem="L3O-9H-ko1" secondAttribute="leading" id="wSD-fO-oPK"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="adContainerView" destination="wun-VL-TA3" id="Eg3-b7-GQr"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="NQg-CW-rui"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vcL-Ku-XQ0" firstAttribute="leading" secondItem="NQg-CW-rui" secondAttribute="leading" id="QCh-ni-Pey"/>
+                            <constraint firstItem="NQg-CW-rui" firstAttribute="trailing" secondItem="vcL-Ku-XQ0" secondAttribute="trailing" id="WQr-Sh-pRI"/>
+                            <constraint firstItem="vcL-Ku-XQ0" firstAttribute="top" secondItem="NQg-CW-rui" secondAttribute="top" id="XUz-32-uwZ"/>
+                            <constraint firstItem="NQg-CW-rui" firstAttribute="bottom" secondItem="vcL-Ku-XQ0" secondAttribute="bottom" id="yfv-pf-xbV"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="lP2-iq-DqZ"/>
+                    <connections>
+                        <outlet property="tableView" destination="vcL-Ku-XQ0" id="FYh-17-jl1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="OYj-Gb-7ce" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1021.7391304347827" y="75"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="leU-ou-KVp">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="1uS-wP-TmY" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="SIk-hU-tgq">
+                        <rect key="frame" x="0.0" y="44" width="414" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="A1P-j8-HOB" kind="relationship" relationship="rootViewController" id="E87-av-w4R"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CKb-Yz-Epz" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="111.59420289855073" y="75"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
