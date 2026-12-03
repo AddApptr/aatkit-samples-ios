@@ -53,7 +53,7 @@ The samples run in AATKit test mode (`testModeAccountId`), so they show test ads
 The AATKit version is declared in one place - change `aatkitVersion` in [`Dependencies/Package.swift`](Dependencies/Package.swift) and all samples will use it:
 
 ```swift
-let aatkitVersion: Version = "3.18.0"
+let aatkitVersion: Version = "3.19.0"
 ```
 
 Then run *File > Packages > Resolve Package Versions* in Xcode.

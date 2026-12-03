@@ -5,7 +5,7 @@ import PackageDescription
 // The AATKit version used by every sample app in this repository.
 // To update AATKit, change this value and then run
 // File > Packages > Resolve Package Versions in Xcode.
-let aatkitVersion: Version = "3.18.0"
+let aatkitVersion: Version = "3.19.0"
 
 let package = Package(
     name: "Dependencies",
